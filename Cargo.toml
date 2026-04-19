@@ -1,0 +1,23 @@
+[package]
+name = "SincroPM-DB2"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+# Servicio Windows
+windows-service = "0.7"
+# Configuración y Serialización
+config = "0.13"
+serde = { version = "1.0", features = ["derive"] }
+# Logs para Visor de Sucesos
+winlog = "0.2.6"
+log = "0.4"
+# Runtime y SQL Server
+tokio = { version = "1", features = ["full"] }
+tokio-util = { version = "0.7", features = ["compat"] }
+tiberius = { version = "0.12", features = ["tds73", "chrono"] }
+chrono = "0.4"
+# Utilidades
+anyhow = "1.0"
+futures-util = "0.3"
+

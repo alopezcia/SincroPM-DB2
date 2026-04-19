@@ -1,0 +1,3 @@
+sql_server_url = "tcp://usuario:password@localhost:1433?database=MiBaseScada&TrustServerCertificate=true"
+sync_interval_secs = 60
+linked_server_path = "[DB2_LINKED].[BIBLIOTECA].[ESQUEMA].[TABLA_SCADA]"
